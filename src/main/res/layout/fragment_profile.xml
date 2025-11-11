@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:drawableStart="@drawable/ic_person"
+            android:drawablePadding="10dp"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btn_edit_profile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Profile"
+            android:layout_gravity="end"
+            android:layout_marginTop="-50dp"
+            android:backgroundTint="@color/colorPrimary"/>
+
+        <androidx.cardview.widget.CardView
+            style="@style/Card.Dashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#FFE0B2"> <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Basic Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <EditText android:id="@+id/edit_full_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Full Name *" android:padding="10dp" android:background="@color/white" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/edit_age" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Age *" android:inputType="number" android:padding="10dp" android:background="@color/white" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/edit_phone_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Phone Number *" android:inputType="phone" android:padding="10dp" android:background="@color/white" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/edit_blood_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Blood Group" android:padding="10dp" android:background="@color/white" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/edit_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Address *" android:padding="10dp" android:background="@color/white" android:minLines="2" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/edit_preferred_language" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Preferred Language" android:padding="10dp" android:background="@color/white"/>
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            style="@style/Card.Dashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#E8F5E9"> <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Health Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medical Conditions:"
+                android:textStyle="italic"/>
+            <EditText android:id="@+id/edit_medical_conditions" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="List any chronic conditions (e.g., Diabetes, Hypertension)" android:padding="10dp" android:background="@color/white" android:minLines="2" android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allergies:"
+                android:textStyle="italic"/>
+            <EditText android:id="@+id/edit_allergies" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="List any allergies (e.g., Penicillin, Peanuts)" android:padding="10dp" android:background="@color/white" android:minLines="2"/>
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            style="@style/Card.Dashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="#FBE9E7"> <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Emergency Contacts"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/text_emergency_contacts_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No emergency contacts added yet. Tap Edit Profile to add."
+                android:layout_gravity="center_horizontal"
+                android:padding="20dp"/>
+
+        </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

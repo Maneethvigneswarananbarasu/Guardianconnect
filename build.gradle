@@ -1,0 +1,30 @@
+// build.gradle (Project Level - FINAL CORRECTED CODE)
+
+buildscript {
+    repositories {
+        // These are the repositories for the PLUGINS themselves. This is correct.
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // Android Gradle Plugin (AGP) dependency
+        classpath 'com.android.tools.build:gradle:8.6.1'
+
+        // Google Services Plugin (REQUIRED for Firebase)
+        // Using version 4.4.4 based on current stability data
+        classpath 'com.google.gms:google-services:4.4.4'
+    }
+}
+
+// Configuration for all modules/subprojects in your project
+// FIX: The allprojects block should be empty or completely removed
+// to prevent repository conflicts.
+allprojects {
+    // Leave this empty or remove the block entirely.
+    // Repositories are now defined in settings.gradle.
+}
+
+// Top-level block for defining project properties (optional, but clean)
+// tasks.register("clean", Delete) {
+//     delete rootProject.buildDir
+// }

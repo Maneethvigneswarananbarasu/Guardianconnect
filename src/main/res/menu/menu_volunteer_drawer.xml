@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:id="@+id/group_volunteer" android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_volunteer_dashboard"
+            android:icon="@drawable/ic_group"
+            android:title="Volunteer Dashboard" />
+        <item
+            android:id="@+id/nav_admin_monitor"
+            android:icon="@drawable/ic_monitor"
+            android:title="Admin Monitor" />
+    </group>
+</menu>
